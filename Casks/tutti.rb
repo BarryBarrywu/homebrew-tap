@@ -8,6 +8,7 @@ cask "tutti" do
   homepage "https://tutti.barrybarrywu.com/"
 
   auto_updates true
+  uninstall quit: "com.recents.tutti"
   depends_on macos: :ventura
 
   app "Tutti.app"
